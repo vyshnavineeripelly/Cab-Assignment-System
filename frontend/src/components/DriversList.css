@@ -1,0 +1,95 @@
+.drivers-list-container {
+  background: rgba(250, 247, 240, 0.95);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(152, 168, 248, 0.15);
+  margin-bottom: 2rem;
+  border-left: 5px solid #cdfcf6;
+}
+
+.drivers-list-container h2 {
+  color: #98a8f8;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.loading,
+.error,
+.no-data {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.1rem;
+}
+
+.loading {
+  color: #98a8f8;
+}
+
+.error {
+  color: #d32f2f;
+  background-color: #ffebee;
+  border-radius: 5px;
+  padding: 1rem;
+}
+
+.no-data {
+  color: #999;
+  font-style: italic;
+}
+
+.drivers-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.drivers-table thead {
+  background-color: rgba(152, 168, 248, 0.15);
+  border-bottom: 2px solid #bccef8;
+}
+
+.drivers-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #98a8f8;
+}
+
+.drivers-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.drivers-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.drivers-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.drivers-table tbody tr.available {
+  background-color: rgba(205, 252, 246, 0.4);
+}
+
+.drivers-table tbody tr.unavailable {
+  background-color: rgba(188, 206, 248, 0.2);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.status-badge.available {
+  background-color: #cdfcf6;
+  color: #98a8f8;
+}
+
+.status-badge.unavailable {
+  background-color: #bccef8;
+  color: #98a8f8;
+}

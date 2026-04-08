@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "mysql2": "^3.20.0"
+  },
+  "name": "cab",
+  "version": "1.0.0",
+  "description": "A full-stack web application for intelligent cab assignment based on driver proximity. Users request rides by providing their coordinates, and the system automatically assigns the nearest available driver using Euclidean distance calculation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

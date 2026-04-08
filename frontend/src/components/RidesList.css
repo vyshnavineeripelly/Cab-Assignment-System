@@ -1,0 +1,115 @@
+.rides-list-container {
+  background: rgba(250, 247, 240, 0.95);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(152, 168, 248, 0.15);
+  border-left: 5px solid #98a8f8;
+}
+
+.rides-list-container h2 {
+  color: #98a8f8;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.loading,
+.error,
+.no-data {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.1rem;
+}
+
+.loading {
+  color: #98a8f8;
+}
+
+.error {
+  color: #d32f2f;
+  background-color: #ffebee;
+  border-radius: 5px;
+  padding: 1rem;
+}
+
+.no-data {
+  color: #999;
+  font-style: italic;
+}
+
+.rides-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.rides-table thead {
+  background-color: rgba(152, 168, 248, 0.15);
+  border-bottom: 2px solid #bccef8;
+}
+
+.rides-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #98a8f8;
+}
+
+.rides-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.rides-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.rides-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.rides-table tbody tr.status-assigned {
+  background-color: rgba(188, 206, 248, 0.3);
+}
+
+.rides-table tbody tr.status-completed {
+  background-color: rgba(205, 252, 246, 0.4);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.status-badge.assigned {
+  background-color: #bccef8;
+  color: #98a8f8;
+}
+
+.status-badge.completed {
+  background-color: #cdfcf6;
+  color: #98a8f8;
+}
+
+.btn-complete {
+  padding: 0.5rem 1rem;
+  background-color: #98a8f8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-complete:hover {
+  background-color: #8298e8;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(152, 168, 248, 0.4);
+}
+
+.btn-complete:active {
+  transform: translateY(0);
+}

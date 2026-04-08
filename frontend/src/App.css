@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #98a8f8 0%, #bccef8 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  gap: 20px;
+}
+
+.app-header {
+  background: rgba(250, 247, 240, 0.98);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(152, 168, 248, 0.2);
+  padding: 2rem 0;
+  text-align: center;
+  border: 2px solid #cdfcf6;
+}
+
+.header-content h1 {
+  color: #98a8f8;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(152, 168, 248, 0.2);
+}
+
+.header-content p {
+  color: #98a8f8;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.app-main {
+  flex: 1;
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.forms-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.lists-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.app-footer {
+  background: rgba(250, 247, 240, 0.95);
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+  color: #98a8f8;
+  box-shadow: 0 5px 20px rgba(152, 168, 248, 0.2);
+  font-weight: 500;
+  border: 2px solid #cdfcf6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-content h1 {
+    font-size: 2rem;
+  }
+
+  .header-content p {
+    font-size: 1rem;
+  }
+
+  .forms-section {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .lists-section {
+    grid-template-columns: 1fr;
+  }
+
+  .app-header {
+    padding: 1.5rem 0;
+  }
+
+  .app-footer {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .app-container {
+    gap: 10px;
+  }
+
+  .container {
+    padding: 0;
+  }
+
+  .header-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .header-content p {
+    font-size: 0.9rem;
+  }
+
+  .forms-section {
+    gap: 1rem;
+  }
+
+  .lists-section {
+    gap: 1rem;
+  }
+}
+
+/* Animation for page load */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.app-container {
+  animation: fadeIn 0.5s ease-out;
+}
